@@ -3,7 +3,7 @@
 
   <p align="center">
     <i>i code sometimes</i> &nbsp;
-    <img src="https://media.istockphoto.com/id/157030584/vector/thumb-up-emoticon.jpg?s=612x612&w=0&k=20&c=GGl4NM_6_BzvJxLSl7uCDF4Vlo_zHGZVmmqOBIewgKg=" width="52" align="middle" alt="thumbs up" />
+    <img src="https://ss.baihkki.my.id/i/NnC1DMvlj4KNJuor74QSpRYa.png" width="52" align="middle" alt="thumbs up" />
   </p>
   <br/>
 
