@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://baihkki.my.id/uploads/hero-cat-cat-ai-pufferfish-cat-1796469288067-7af2e2b6.webp" alt="Alternative text for screen readers" width="100%" />
+  <img src="https://baihkki.my.id/uploads/hero-cat-cat-ai-pufferfish-cat-1796469288067-7af2e2b6.webp" alt="Alternative text for screen readers" width="50%" />
 
   <p align="center">
     <i>i code sometimes</i> &nbsp;
